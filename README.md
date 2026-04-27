@@ -1,8 +1,12 @@
 # 🐦 Barmaq Quşu (Finger Bird Game)
 A modern Flappy Bird-style game controlled using your hand gestures ✋ powered by MediaPipe Hands. Move your index finger to control the bird in real-time and avoid obstacles!
+
+
 🚀 Demo
 👉 Live Demo: https://flappy-bird-hand-gesture.netlify.app/
-(Replace with your deployed link — e.g., Netlify / Vercel / GitHub Pages)
+
+
+
 ✨ Features
 🖐️ Hand Gesture Control (No keyboard/mouse needed)
 🎮 Smooth Flappy Bird Mechanics
@@ -27,16 +31,16 @@ Avoid obstacles 🧱
 Collect 2X bonus for double points 💰
 Try to beat your high score 🏆
 📸 Preview
-�
-(Replace with actual screenshot or GIF)
-⚙️ Installation & Setup
-Bash
+
+Installation & Setup
 # Clone the repository
 git clone https://github.com/your-username/finger-bird.git
 
 # Open project
 cd finger-bird
 
+# Run locally
+Just open index.html in your browser
 # Run locally
 Just open index.html in your browser
 🌐 Deployment
